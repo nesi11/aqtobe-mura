@@ -1,0 +1,44 @@
+@media (max-width:760px){
+  :root{--top:54px}
+  .nav{display:none}
+  .top{gap:12px}
+  .top .qbtn{display:flex;margin-left:auto;width:44px;height:44px;align-items:center;justify-content:center;border:0;background:none}
+  .top .qbtn svg{width:22px;height:22px;stroke:var(--ink)}
+  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;color:#AEB3BA;text-decoration:none;font:600 11px/1 var(--f-text);border-radius:10px}
+  .tabbar a svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8}
+  .tabbar a[aria-current="page"]{color:#fff;background:#24272C}
+  body{padding-bottom:72px}
+  /* реестр: жол-карточкалар */
+  .filters{top:var(--top);gap:8px}
+  .filters .fsearch{flex-basis:100%}
+  .filters select,.mside-h select{flex:1 1 40%;max-width:none}
+  .seg{overflow-x:auto;max-width:100%}
+  .view{margin-left:0}
+  .reg thead{display:none}
+  .reg tr.row{display:grid;grid-template-columns:76px 1fr;grid-template-areas:"th nm" "th meta";column-gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+  .reg tr.row td{border:0;padding:0}
+  .reg td.no,.reg td.ds,.reg td.ls,.reg td.er{display:none}
+  .reg td.th{grid-area:th}
+  .reg .th img,.reg .th .ph{width:76px;height:76px}
+  .reg td.nm{grid-area:nm}
+  .reg td.dt{grid-area:meta;padding-top:4px;color:var(--blue)}
+  .reg tr.era-sep{display:block}
+  .reg tr.era-sep td{display:block}
+  .gal{columns:2 150px;column-gap:10px}
+  .gal span{font-size:14px}
+  .ob-title h1{font-size:27px}
+  .ob-cap{position:static;padding:8px var(--pad);background:#0E1013;text-align:left;max-width:none}
+  .pos{grid-template-columns:1fr 1fr;gap:8px}
+  .pos .bar{grid-column:1/-1;order:-1}
+  .pos a.nx{justify-content:flex-end;text-align:right}
+  .ob-body{grid-template-columns:minmax(0,1fr);padding-top:24px}
+  .txt,.passport{min-width:0}
+  .passport{position:static;order:2}
+  .txt p{font-size:16px}
+  .mapwrap{grid-template-columns:1fr;grid-template-rows:58svh auto;height:auto}
+  #map{order:-1;height:58svh}
+  .mside{border-right:0}
+  .mlist{max-height:none;overflow:visible}
+  .foot{padding-bottom:110px}
+}

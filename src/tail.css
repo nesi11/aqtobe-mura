@@ -1,0 +1,30 @@
+@media (max-width:1100px){ .mapwrap{grid-template-columns:320px 1fr} .howto a{grid-template-columns:50px 1fr 30px} .howto span{grid-column:2} }
+@media (max-width:760px){
+  .word{font-size:20.5vw;white-space:normal}
+  .hero-ui{justify-content:flex-end;padding-bottom:140px}
+  .hero-ui .lede{font-size:15px}
+  .hud .yr{font-size:15vw}
+  .rail{display:none}
+  .road{height:46%;padding-bottom:84px}
+  .hint{bottom:92px}
+  .tk{width:150px}
+  .tk .im{height:96px}
+  .tk b{font-size:13px}
+  .lbl3 b{font-size:12px}
+  .lbl3 small{display:none}
+  .st-in{grid-template-columns:1fr}
+  .st-in{gap:30px}
+  .stone{max-width:150px;margin:0 0 0 4px}
+  .band .bl{left:calc(112% + 22px);white-space:normal;width:calc(100vw - 230px);font-size:12px;line-height:1.25}
+  .band .bl b{font-size:15px}
+  .st-panel{min-height:0}
+  .st-panel .sp-n{font-size:64px}
+  .howto a{grid-template-columns:40px 1fr 24px;gap:12px}
+  .howto b{font-size:20px}
+  .howto span{grid-column:2;font-size:14px}
+  .stamp{width:76px;height:76px;font-size:28px}
+  .stamp small{bottom:12px}
+  body.on-dark{padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important} .carve .orn path{stroke-dashoffset:0} }
+.top .qbtn svg{stroke:#EDEBE4}
